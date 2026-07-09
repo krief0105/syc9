@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>碩彥企業股份有限公司 | 真空幫浦維修與銷售專家</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        /* 客製化品牌樣式 */
+        :root {
+            --primary-color: #004a99;
+        }
+        body {
+            font-family: 'Helvetica Neue', Helvetica, Arial, '微軟正黑體', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .navbar-brand {
+            font-size: 1.5rem;
+            letter-spacing: 1px;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,74,153,0.85), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1920&q=80') no-repeat center center;
+            background-size: cover;
+            color: white;
+            padding: 120px 0;
+        }
+        .section-title {
+            position: relative;
+            margin-bottom: 50px;
+            padding-bottom: 15px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--primary-color);
+            border-radius: 2px;
+        }
+        /* 讓深色背景的標題底線變成亮色 */
+        .section-title.text-white::after {
+            background-color: #0dcaf0;
+        }
+        .product-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0,0,0,0.15);
+        }
+        
+        /* 遊戲區塊樣式 */
+        #gameCanvas {
+            background-color: #1a1a2e;
+            border: 4px solid #0dcaf0;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 100%;
+            display: block;
+            margin: 0 auto;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">碩彥企業 SYCGROUPS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-medium">
+                    <li class="nav-item"><a class="nav-link" href="#about">關於我們</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">產品與服務</a></li>
+                    <li class="nav-item"><a class="nav-link text-primary fw-bold" href="#minigame">幫浦小遊戲</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">聯絡我們</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold mb-4 text-white">專業真空幫浦保養及維修</h1>
+            <p class="lead mb-5 fs-4 text-light">十多年豐富經驗，提供國內外真空產品及精密量測儀器解決方案<br><span class="fs-6 opacity-75">HANBELL | EBARA | ULVAC | LEYBOLD | EDWARDS | CTI</span></p>
+            <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 rounded-pill fw-bold shadow">立即聯絡我們</a>
+        </div>
+    </header>
+
+    <section id="about" class="py-5">
+        <div class="container text-center py-4">
+            <h2 class="section-title">關於碩彥</h2>
+            <div class="row justify-content-center mt-4">
+                <div class="col-md-8 text-start fs-5">
+                    <p>碩彥企業股份有限公司自成立以來，主要以維修保養 Vacuum Pump、System & Vacuum parts 銷售為核心業務。我們擁有完善的保養維修與檢測設備，藉由堅實的技術基礎，提供專業保養及各式真空幫浦銷售服務。</p>
+                    <p>我們的願景是藉由不斷的技術精進，維持專業與創新的價值。滿足客戶對品質與貨物的需求，並達到永續經營、技能扎根傳承社會的目標。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="py-5 bg-light">
+        <div class="container py-4">
+            <h2 class="section-title text-center">主要業務與產品</h2>
+            <div class="row g-4 mt-3">
+                <div class="col-md-4">
+                    <div class="card product-card border-0 shadow-sm">
+                        <div class="card-body text-center p-5">
+                            <div class="mb-4 text-primary" style="font-size: 3rem;">🔧</div>
+                            <h4 class="card-title fw-bold mb-3">真空幫浦維修與保養</h4>
+                            <p class="card-text text-muted">提供各廠牌真空泵浦的專業維修與定期保養，確保廠內設備與產線穩定運行，延長使用壽命。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card product-card border-0 shadow-sm">
+                        <div class="card-body text-center p-5">
+                            <div class="mb-4 text-primary" style="font-size: 3rem;">📦</div>
+                            <h4 class="card-title fw-bold mb-3">國內外真空產品代理</h4>
+                            <p class="card-text text-muted">持續擴充產業業務，代理與銷售高品質真空相關設備、中古機台、AOI 系統等。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card product-card border-0 shadow-sm">
+                        <div class="card-body text-center p-5">
+                            <div class="mb-4 text-primary" style="font-size: 3rem;">🔬</div>
+                            <h4 class="card-title fw-bold mb-3">精密量測與測漏儀器</h4>
+                            <p class="card-text text-muted">提供如皮拉尼真空計等標準高精密量測儀器及真空測漏設備，滿足實驗室與半導體嚴苛要求。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="minigame" class="py-5 bg-dark text-white">
+        <div class="container text-center py-4">
+            <h2 class="section-title text-white">互動挑戰：幫浦抽氣飛行</h2>
+            <p class="lead mb-4 text-white-50">啟動幫浦！按下鍵盤的 <strong class="text-info">空白鍵(Space)</strong> 或 <strong class="text-info">點擊遊戲畫面</strong> 往上抽氣，請避開管線障礙物。</p>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <canvas id="gameCanvas" width="400" height="500"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-5">
+        <div class="container py-4">
+            <h2 class="section-title text-center">聯絡我們</h2>
+            <div class="row mt-5 justify-content-center g-4">
+                <div class="col-md-5">
+                    <div class="bg-primary text-white p-5 rounded-4 shadow h-100">
+                        <h4 class="mb-4 fw-bold">碩彥企業股份有限公司</h4>
+                        <p class="mb-4 opacity-75">有任何真空設備維修或採購需求，歡迎隨時與我們聯繫，我們將有專人為您服務。</p>
+                        <ul class="list-unstyled fs-5">
+                            <li class="mb-3 d-flex align-items-center">
+                                <span class="me-3">📞</span> 
+                                <a href="tel:03-5514040" class="text-white text-decoration-none">03-5514040 (市話)</a>
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <span class="me-3">📱</span> 
+                                <a href="tel:0958514040" class="text-white text-decoration-none fw-bold">0958514040 (行動)</a>
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <span class="me-3">📠</span> 
+                                03-5530294
+                            </li>
+                            <li class="mb-3 d-flex align-items-center">
+                                <span class="me-3">📧</span> 
+                                <a href="mailto:Denny_hsiao@sycgroups.com.tw" class="text-white text-decoration-none" style="word-break: break-all;">Denny_hsiao@sycgroups.com.tw</a>
+                            </li>
+                            <li class="mb-3 d-flex align-items-start">
+                                <span class="me-3">🏢</span> 
+                                <span>302 新竹縣竹北市中和街191巷15弄6號</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <form class="bg-white p-5 border rounded-4 shadow-sm h-100">
+                        <h5 class="mb-4 fw-bold text-primary">線上詢問</h5>
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-muted fw-bold">姓名 / 公司名稱</label>
+                                <input type="text" class="form-control form-control-lg bg-light border-0" placeholder="請輸入姓名">
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label text-muted fw-bold">聯絡電話</label>
+                                <input type="tel" class="form-control form-control-lg bg-light border-0" placeholder="請輸入電話">
+                            </div>
+                        </div>
+                        <div class="mb-4">
+                            <label class="form-label text-muted fw-bold">需求說明</label>
+                            <textarea class="form-control form-control-lg bg-light border-0" rows="5" placeholder="請簡述您的需求或遇到的問題..."></textarea>
+                        </div>
+                        <button type="button" class="btn btn-primary btn-lg w-100 fw-bold" onclick="alert('前端示範表單完成！')">送出訊息</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center py-4 bg-dark text-white-50 border-top border-secondary">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 碩彥企業股份有限公司 (SHUOH YANN CO, LTD). All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        const cvs = document.getElementById("gameCanvas");
+        const ctx = cvs.getContext("2d");
+
+        // 遊戲狀態與變數
+        let frames = 0;
+        let score = 0;
+        const state = {
+            current: 0,
+            getReady: 0,
+            game: 1,
+            over: 2
+        };
+
+        // 我們的「主角」：代表真空幫浦抽氣的光球
+        const pump = {
+            x: 50,
+            y: 250,
+            radius: 12,
+            gravity: 0.25, // 往下掉的重力
+            lift: 5,       // 往上吸的力量
+            speed: 0,
+            
+            draw: function() {
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fillStyle = "#0dcaf0"; // 科技感的亮藍色
+                ctx.fill();
+                ctx.strokeStyle = "#fff";
+                ctx.lineWidth = 2;
+                ctx.stroke();
+                ctx.closePath();
+            },
+            
+            // 執行抽氣動作 (往上飛)
+            flap: function() {
+                this.speed = -this.lift;
+            },
+            
+            update: function() {
+                // 如果不是在遊戲進行中，就不受重力影響
+                if (state.current !== state.game) return;
+                
+                this.speed += this.gravity;
+                this.y += this.speed;
+
+                // 碰到地板，遊戲結束
+                if (this.y + this.radius >= cvs.height) {
+                    this.y = cvs.height - this.radius;
+                    state.current = state.over;
+                }
+                
+                // 碰到天花板，防止飛出畫面
+                if (this.y - this.radius <= 0) {
+                    this.y = this.radius;
+                    this.speed = 0;
+                }
+            }
+        };
+
+        // 障礙物：代表設備內的管線
+        const pipes = {
+            position: [],
+            width: 40,
+            gap: 130, // 上下管線的間距 (越大越簡單)
+            dx: 2,    // 管線移動速度
+            
+            draw: function() {
+                for (let i = 0; i < this.position.length; i++) {
+                    let p = this.position[i];
+                    let topYPos = p.y;
+                    let bottomYPos = p.y + this.gap;
+                    
+                    ctx.fillStyle = "#555"; // 管線顏色 (灰色)
+                    // 畫上方管線
+                    ctx.fillRect(p.x, 0, this.width, topYPos);
+                    // 畫下方管線
+                    ctx.fillRect(p.x, bottomYPos, this.width, cvs.height - bottomYPos);
+                    
+                    // 加上一點邊框讓管線立體一點
+                    ctx.strokeStyle = "#333";
+                    ctx.strokeRect(p.x, 0, this.width, topYPos);
+                    ctx.strokeRect(p.x, bottomYPos, this.width, cvs.height - bottomYPos);
+                }
+            },
+            
+            update: function() {
+                if (state.current !== state.game) return;
+                
+                // 每 120 幀產生一組新管線
+                if (frames % 120 == 0) {
+                    this.position.push({
+                        x: cvs.width,
+                        // 隨機產生上方管線的高度 (最少 50px，最多畫布高度減去 gap 再減 50px)
+                        y: Math.max(50, Math.random() * (cvs.height - this.gap - 100) + 50) 
+                    });
+                }
+                
+                for (let i = 0; i < this.position.length; i++) {
+                    let p = this.position[i];
+                    p.x -= this.dx;
+
+                    let bottomPipeYPos = p.y + this.gap;
+
+                    // 碰撞偵測 (主角是否撞到管線)
+                    if (pump.x + pump.radius > p.x && pump.x - pump.radius < p.x + this.width) {
+                        // 檢查 Y 軸是否在管線內
+                        if (pump.y - pump.radius < p.y || pump.y + pump.radius > bottomPipeYPos) {
+                            state.current = state.over;
+                        }
+                    }
+
+                    // 得分機制 (當管線成功被越過)
+                    if (p.x + this.width === pump.x) {
+                        score += 1;
+                    }
+
+                    // 移除已經移出畫面的管線，節省記憶體
+                    if (p.x + this.width <= 0) {
+                        this.position.shift();
+                        i--; // 陣列少了一個元素，索引要退一格
+                    }
+                }
+            },
+            
+            reset: function() {
+                this.position = [];
+            }
+        };
+
+        // 繪製畫面
+        function draw() {
+            // 清除畫布並填上背景色
+            ctx.fillStyle = "#1a1a2e";
+            ctx.fillRect(0, 0, cvs.width, cvs.height);
+            
+            pipes.draw();
+            pump.draw();
+            
+            // 繪製文字與分數
+            ctx.fillStyle = "#FFF";
+            ctx.textAlign = "center";
+            
+            if (state.current == state.getReady) {
+                ctx.font = "24px '微軟正黑體', sans-serif";
+                ctx.fillText("按「空白鍵」開始抽氣", cvs.width / 2, cvs.height / 2 - 20);
+                ctx.font = "16px '微軟正黑體', sans-serif";
+                ctx.fillStyle = "#0dcaf0";
+                ctx.fillText("或直接點擊遊戲畫面", cvs.width / 2, cvs.height / 2 + 20);
+            } else if (state.current == state.over) {
+                ctx.font = "30px '微軟正黑體', sans-serif";
+                ctx.fillStyle = "#ff4d4d"; // 失敗的紅色
+                ctx.fillText("設備碰撞，遊戲結束", cvs.width / 2, cvs.height / 2 - 30);
+                
+                ctx.font = "20px '微軟正黑體', sans-serif";
+                ctx.fillStyle = "#FFF";
+                ctx.fillText("本次抽氣得分: " + score, cvs.width / 2, cvs.height / 2 + 10);
+                
+                ctx.font = "16px '微軟正黑體', sans-serif";
+                ctx.fillStyle = "#aaa";
+                ctx.fillText("按「空白鍵」或「點擊畫面」重新開始", cvs.width / 2, cvs.height / 2 + 50);
+            } else {
+                // 遊戲進行中顯示分數
+                ctx.font = "40px Arial";
+                ctx.fillText(score, cvs.width / 2, 50);
+            }
+        }
+
+        // 更新畫面邏輯
+        function update() {
+            pump.update();
+            pipes.update();
+        }
+
+        // 遊戲主迴圈
+        function loop() {
+            update();
+            draw();
+            frames++;
+            requestAnimationFrame(loop); // 請求瀏覽器畫下一幀
+        }
+
+        // 控制器邏輯 (統一處理鍵盤與點擊事件)
+        function actionHandler(e) {
+            // 如果是鍵盤事件，且不是按空白鍵，則不作動
+            if (e.type === 'keydown' && e.code !== 'Space') return;
+            
+            // 如果按了空白鍵，阻止網頁預設的向下捲動行為
+            if (e.type === 'keydown' && e.code === 'Space') {
+                e.preventDefault();
+            }
+
+            switch (state.current) {
+                case state.getReady:
+                    state.current = state.game;
+                    break;
+                case state.game:
+                    pump.flap();
+                    break;
+                case state.over:
+                    pipes.reset();
+                    score = 0;
+                    pump.y = 250;
+                    pump.speed = 0;
+                    state.current = state.getReady;
+                    break;
+            }
+        }
+
+        // 綁定事件監聽器
+        document.addEventListener("keydown", actionHandler); // 鍵盤
+        cvs.addEventListener("mousedown", actionHandler);    // 滑鼠點擊畫布
+        cvs.addEventListener("touchstart", function(e) {     // 手機觸控
+            e.preventDefault(); // 防止手機端連點放大
+            actionHandler(e);
+        }, {passive: false});
+
+        // 啟動迴圈
+        loop();
+    </script>
+</body>
+</html>
